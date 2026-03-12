@@ -3,6 +3,7 @@ const cors = require("cors");
 const connectDB = require("./db");
 const userRoutes = require("./routes/userRoutes");
 const app = express();
+require("dotenv").config();
 //middleware
 app.use(cors());
 app.use(express.json());
